@@ -1,0 +1,7 @@
+.<br>
+|-- platform<br>
+|&nbsp;&nbsp;&nbsp;&nbsp;\-- ttwebplatform<br>
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- felix-main<br>
+|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\-- xwork-core<br>
+|-- .gitignore<br>
+\-- README.md<br>
