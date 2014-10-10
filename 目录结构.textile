@@ -1,20 +1,22 @@
-.<br>
-|-- <b>platform</b><br>
-|&nbsp;&nbsp;&nbsp;&nbsp;\-- <b>ttwebplatform</b>&nbsp;&nbsp;#插件式web工程<br>
-|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- <i>felix-main</i><br>
-|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- <i>freemarker</i><br>
-|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- <i>osgi</i><br>
-|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- <i>src</i><br>
-|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- <i>struts2-core</i><br>
-|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- <i>struts2-embeddedjsp</i><br>
-|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- <i>struts2-example</i><br>
-|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- <i>struts2-json</i><br>
-|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- <i>struts2-osgi</i><br>
-|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- <i>ttsoft-osgi</i><br>
-|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- <i>WebRoot</i><br>
-|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- <i>META-INF</i><br>
-|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|-- <i>WEB-INF</i><br>
-|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\-- <i>index.html</i><br>
-|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;\-- <i>xwork-core</i><br>
-|-- .gitignore<br>
-\-- README.md<br>
+<pre><code>
+.
+|-- platform
+|   `-- ttwebplatform                 #插件式web工程
+|       |-- felix-main
+|       |-- freemarker
+|       |-- osgi
+|       |-- src
+|       |-- struts2-core
+|       |-- struts2-embeddedjsp
+|       |-- struts2-example
+|       |-- struts2-json
+|       |-- struts2-osgi
+|       |-- ttsoft-osgi
+|       |-- WebRoot
+|       |   |-- META-INF
+|       |   |-- WEB-INF
+|       |   `-- index.html
+|       `-- xwork-core
+|-- .gitignore
+`-- README.md
+</code></pre>
