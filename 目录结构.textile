@@ -1,22 +1,32 @@
 <pre><code>
 .
 |-- platform
-|   `-- ttwebplatform                 #插件式web工程
-|       |-- felix-main
-|       |-- freemarker
-|       |-- osgi
-|       |-- src
-|       |-- struts2-core
-|       |-- struts2-embeddedjsp
-|       |-- struts2-example
-|       |-- struts2-json
-|       |-- struts2-osgi
-|       |-- ttsoft-osgi
-|       |-- WebRoot
-|       |   |-- META-INF
-|       |   |-- WEB-INF
-|       |   `-- index.html
-|       `-- xwork-core
+|   |-- ttwebplatform                    #插件式web工程
+|   |   |-- src                              #保留的源码目录
+|   |   |-- felix-main                       #felix main代码，修正插件启动顺序
+|   |   |-- freemarker                       #
+|   |   |-- osgi                             #配置目录，包括插件集、日志、strut2等配置信息
+|   |   |-- struts2-core                     #struts2源码目录
+|   |   |-- struts2-embeddedjsp              #struts2插件，jsp可放于jar和插件中访问
+|   |   |-- struts2-example                  #
+|   |   |-- struts2-json      
+|   |   |-- struts2-osgi                     #启动osgi容器
+|   |   |-- ttsoft-osgi                      #自建源码
+|   |   |-- xwork-core
+|   |   |-- ttsoft-main                      #自建源码，main启动此工程
+|   |   |-- spring                           #spring源码目录
+|   |   |-- test                             #测试代码
+|   |   |-- WebRoot                       
+|   |   |   |-- META-INF
+|   |   |   |-- WEB-INF
+|   |   |   `-- index.html
+|   |   `-- README                           #工程集成记录
+|   |-- ttwebplatform                    #插件式web工程2，可以测试webservices
+|   |-- ttsoft.osgi.test.hell            #插件工程，hello测试
+|   |-- ttsoft.osgi.test.spring.hello    #插件工程，spring测试
+|   |-- ttsoft.osgi.test.springmvc.hello #插件工程，spring mvc测试
+|   |-- ttsoft.osgi.test.struts2.hello   #插件工程，struts2测试
+|   `-- ttsoft.osgi.test.mybatis         #插件工程，mybatis测试，需要使用数据源插件
 |-- .gitignore
 `-- README.md
 </code></pre>
