@@ -26,7 +26,7 @@
 |   |-- ttsoft.osgi.test.spring.hello    #插件工程，spring测试
 |   |-- ttsoft.osgi.test.springmvc.hello #插件工程，spring mvc测试
 |   |-- ttsoft.osgi.test.struts2.hello   #插件工程，struts2测试
-|   `-- ttsoft.osgi.test.mybatis         #插件工程，mybatis测试，需要使用数据源插件
+|   `-- ttsoft.osgi.test.mybatis         #插件工程，mybatis测试，需要使用数据源服务
 |-- platform-release
 |   |-- platform                         #插件式web工程发布分支
 |   |   |-- src                              #保留的源码目录
