@@ -29,6 +29,19 @@
 |   `-- ttsoft.osgi.test.mybatis         #插件工程，mybatis测试，需要使用数据源插件
 |-- platform-release
 |   |-- platform                         #插件式web工程发布分支
+|   |   |-- src                              #保留的源码目录
+|   |   |-- osgi                             #源码目录
+|   |   |   |-- bundles                          #按数字大小启动的插件
+|   |   |   |-- frameworkx.springframework...    #spring quartz补丁
+|   |   |   |-- log4j.properties                 #log4j配置
+|   |   |   |-- struts.xml                       #struts2配置
+|   |   |   `-- ttsoft-osgi.properties           #自定义配置
+|   |   `-- WebRoot
+|   |       |-- META-INF
+|   |       `-- WEB-INF
+|   |           |-- lib                          #需要的jar
+|   |           |-- springMVCServlet-servlet.xml #spring mvc配置，为空。插件实现
+|   |           `-- web.xml                      #
 |   |-- lib.ttwebplatform                #插件工程，为其他插件提供插件式web工程的library
 |   |-- ttsoft.osgi.base                 #插件工程，提供公共类
 |   |-- ttsoft.osgi.datasource           #插件工程，提供数据源服务
